@@ -1,5 +1,5 @@
 # Contrase-a-segura-
-its good to start with the basics I guess :) }
+its good to start with the basics I guess :) 
 import random
 import string
 
